@@ -8,6 +8,7 @@ This setup is intended for learning, customization, and production-ready control
 * Babel for JSX & modern JavaScript
 * Hot Module Replacement (HMR)
 * CSS support
+* Tailwind CSS v4
 * Source maps for debugging
 * Clean production builds
 
