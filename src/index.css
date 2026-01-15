@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+/* Enable class-based dark mode */
+@variant dark (&:where(.dark, .dark *));
+
+/* Defining custom colors using CSS variables */
+:root {
+  --bg: 255 255 255;
+  --text: 17 24 39;
+  --card: 243 244 246;
+  --box: 0 245 234;
+}
+
+.dark {
+  --bg: 17 24 39;
+  --text: 243 244 246;
+  --card: 31 41 55;
+  --box: 255 245 230;
+}
+
+/* Extending Tailwind using the variables */
+@theme {
+  --color-bg: rgb(var(--bg));
+  --color-text: rgb(var(--text));
+  --color-card: rgb(var(--card));
+  --color-box: rgb(var(--box));
+}
